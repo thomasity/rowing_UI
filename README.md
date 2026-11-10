@@ -47,7 +47,3 @@ This aligns with goals set by the NASA X-Hab Academic Innovation Challenge, prom
 3. Connect incoming telemetry data (e.g., via UART, I2C, or SPI).
 4. The screen will automatically display rep counts and weight values in real-time.
 
-## 🧠 Difficulty
-
-**Intermediate** — designed for students and engineers familiar with Arduino, embedded I/O, and graphical displays.
-
